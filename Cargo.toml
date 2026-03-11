@@ -1,0 +1,12 @@
+[package]
+name = "rustserial"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+serialport = "4.0"
+crossbeam-channel = "0.5"
+crossterm = "0.27"
+ratatui = "0.20"
+chrono = "0.4"
